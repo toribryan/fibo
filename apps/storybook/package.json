@@ -13,15 +13,15 @@
     "chromatic": "chromatic --exit-zero-on-changes"
   },
   "dependencies": {
-    "@base-ui/react": "^1.8.0",
+    "@base-ui/react": "^1.10.0",
     "@workspace/docs-blocks": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "lucide-react": "^1.48.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "lucide-react": "^1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@chromatic-com/storybook": "^5.3.1",
+    "@chromatic-com/storybook": "^5.6.2",
     "@mdx-js/react": "^3.1.1",
     "@storybook/addon-a11y": "10.6.0",
     "@storybook/addon-docs": "10.6.0",
@@ -30,20 +30,20 @@
     "@tailwindcss/postcss": "^4",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^6.1.1",
-    "@vitest/browser": "^5.0.3",
-    "@vitest/browser-playwright": "^5.0.3",
-    "@vitest/coverage-v8": "^5.0.3",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "@workspace/eslint-config": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
     "chromatic": "^18.10.1",
-    "eslint": "^10.11.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-storybook": "10.6.0",
-    "playwright": "^1.63.0",
+    "playwright": "^1.66.1",
     "storybook": "10.6.0",
     "tailwindcss": "^4",
     "typescript": "^6.0.3",
-    "vite": "^8.2.2",
-    "vitest": "^5.0.3"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
